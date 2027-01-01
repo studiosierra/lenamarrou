@@ -1,6 +1,11 @@
 ---
 titre: "Le bilan psychomoteur : À qui s'adresse-t-il et comment se déroule-t-il ?"
 date: 2027-01-01
+resume: >-
+  Maladresse, difficultés d’écriture, manque de coordination, agitation ou
+  problèmes d’équilibre… Comment savoir si un bilan psychomoteur pourrait vous
+  aider ou aider votre enfant ? Découvrez ce que permet d’évaluer ce bilan, à
+  qui il s’adresse et comment se déroulent les rendez-vous.
 brouillon: false
 ---
 Le bilan psychomoteur permet de mieux comprendre le fonctionnement d’une personne dans ses dimensions motrices, corporelles, spatiales, temporelles et attentionnelles. Il permet d’identifier ses points forts, de repérer d’éventuelles difficultés et de déterminer si un accompagnement en psychomotricité pourrait lui être bénéfique.
